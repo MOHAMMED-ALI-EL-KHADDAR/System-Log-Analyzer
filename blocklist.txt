@@ -1,0 +1,3 @@
+# Demo blocklist (documentation ranges only - replace with real threat intel)
+203.0.113.99
+198.51.100.0/28   # demo CIDR
